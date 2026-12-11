@@ -2,7 +2,7 @@
 
 The chosen template is the skeleton. Fill its headings in place. Keep its extra prompts (type of change, process checklist, license). Drop `<!-- instructional comments -->` once the slot is filled. Keep visible headings, links, and checkboxes.
 
-**Title** follows SKILL.md: the card's title when Card is present; otherwise a line from Change, as confirmed.
+**Title** follows SKILL.md.
 
 Each C is written as in SKILL.md §3 Emit, then poured:
 
