@@ -29,10 +29,10 @@ One round, only for gaps:
 
 - **Template** — when the hunt found several. Present them and ask which to use.
 - **Card** — always. Present each candidate and ask which is the card. If the hunt was empty, ask whether a card exists.
-- **Context** — the *why*, if it is not already in the confirmed card or the prompter's words.
+- **Context** — the _why_, if it is not already in the confirmed card or the prompter's words.
 - **Confirmation** — the post-publish check, if observability was empty: how this change will be known to have worked after publish.
 - **Considerations** — alternatives, doubts, reviewer questions, if the conversation (and commits/comments) have not already supplied them. "None, because …" counts.
-- **Title** — confirm it if it was inferred (no card title to copy).
+- **Title** — confirm it if it was drafted (no outcome-focused card title to use).
 
 Done when every gap above has a sourced answer.
 
@@ -50,11 +50,11 @@ Omit this heading when the user confirmed there is no card.
 
 #### Context
 
-The *why*, a couple of sentences, in the card's, the prompter's, or the user's words.
+The _why_, a couple of sentences, in the card's, the prompter's, or the user's words.
 
 #### Change
 
-A short *how* that accounts for every commit in the range.
+A short _how_ that accounts for every commit in the range.
 
 #### Confirmation
 
@@ -64,6 +64,6 @@ A markdown checklist. Checked rows (`- [x]`) for verification already in the cha
 
 Sourced alternatives, doubts, and reviewer questions. "None, because …" counts.
 
-**Title.** The card's title when Card is present; otherwise a line from Change, as confirmed.
+**Title.** Plain prose describing the intended outcome of the change — never semantic commit syntax (no `feat:`, `fix:`, `chore:` prefixes). Use the card's title when Card is present and already describes the intended outcome; otherwise draft one and confirm it in step 2.
 
 Done when every heading that belongs is filled, Card is omitted only on confirmed absence, Confirmation is a checklist with a checked row for every test that exists and at least one unchecked post-publish row, and every sourced answer appears. Stop — the body is the product.

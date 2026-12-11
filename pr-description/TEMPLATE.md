@@ -2,20 +2,20 @@
 
 The chosen template is the skeleton. Fill its headings in place. Keep its extra prompts (type of change, process checklist, license). Drop `<!-- instructional comments -->` once the slot is filled. Keep visible headings, links, and checkboxes.
 
-**Title** follows SKILL.md: the card's title when Card is present; otherwise a line from Change, as confirmed.
+**Title** follows SKILL.md.
 
 Each C is written as in SKILL.md §3 Emit, then poured:
 
-| Their heading | C |
-|---|---|
-| Card, Related Issue(s), Ticket | Card |
-| Context, Why, Motivation, Background | Context |
-| Change, Changes | Change |
-| Description, Summary | Context then Change, as `**Context**` / `**Change**` blocks under their heading |
-| Confirmation, Test plan, Testing, How has this been tested | Confirmation |
-| Considerations, Additional Notes, Notes, Alternatives | Considerations |
+| Their heading                                              | C                                                                               |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Card, Related Issue(s), Ticket                             | Card                                                                            |
+| Context, Why, Motivation, Background                       | Context                                                                         |
+| Change, Changes                                            | Change                                                                          |
+| Description, Summary                                       | Context then Change, as `**Context**` / `**Change**` blocks under their heading |
+| Confirmation, Test plan, Testing, How has this been tested | Confirmation                                                                    |
+| Considerations, Additional Notes, Notes, Alternatives      | Considerations                                                                  |
 
-A template that already *is* the Five Cs is filled in place.
+A template that already _is_ the Five Cs is filled in place.
 
 **Card.** Host issue → their closing keyword (`Fixes #12`). Jira, Trello, Linear → title plus link. No card → remove their Related Issues / Card heading.
 
