@@ -29,7 +29,7 @@ One round, only for gaps:
 
 - **Template** — when the hunt found several. Present them and ask which to use.
 - **Card** — always. Present each candidate and ask which is the card. If the hunt was empty, ask whether a card exists.
-- **Context** — the *why*, if it is not already in the confirmed card or the prompter's words.
+- **Context** — the _why_, if it is not already in the confirmed card or the prompter's words.
 - **Confirmation** — the post-publish check, if observability was empty: how this change will be known to have worked after publish.
 - **Considerations** — alternatives, doubts, reviewer questions, if the conversation (and commits/comments) have not already supplied them. "None, because …" counts.
 - **Title** — confirm it if it was inferred (no card title to copy).
@@ -50,11 +50,11 @@ Omit this heading when the user confirmed there is no card.
 
 #### Context
 
-The *why*, a couple of sentences, in the card's, the prompter's, or the user's words.
+The _why_, a couple of sentences, in the card's, the prompter's, or the user's words.
 
 #### Change
 
-A short *how* that accounts for every commit in the range.
+A short _how_ that accounts for every commit in the range.
 
 #### Confirmation
 
