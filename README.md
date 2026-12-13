@@ -11,7 +11,7 @@ A public home for skills that make common writing work repeatable.
 
 - **pr-description** — a pull request title and Five-C body (Card, Context, Change, Confirmation, Considerations) from the branch's commits and a short conversation. When the repo has a pull-request template, the Five Cs augment it. The Five Cs follow [On Writing Pull Request Descriptions Well](https://www.johnsy.com/blog/2026/02/17/on-writing-pull-request-descriptions-well/).
 - **readme** — a root `README.md` that is clear above the fold and up to date with the repo.
-- **risk-statements** — a Hubbard-form statement: a 90% CI that an event occurs leading to an outcome, that causes an impact, over a time horizon, with an evidence grade. The form follows Douglas Hubbard, *How to Measure Anything*.
+- **risk-statements** — a Hubbard-form statement: a 90% CI that an event occurs leading to an outcome, that causes an impact, over a time horizon, with an evidence grade. The form follows Douglas Hubbard, _How to Measure Anything_.
 
 ## Getting started
 
@@ -72,7 +72,7 @@ mise run update-deps        # within-range bumps
 
 ## Contributing
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org/). `main` requires a green `build` check (CI and aube-lock both publish that name). Apply or refresh the ruleset with:
+Commits follow [Conventional Commits](https://www.conventionalcommits.org/). `main` requires a green `build` check (CI and aube-lock both publish that name). Write deploy keys bypass that check so the release job can push the changelog commit; keep a single write key titled `semantic-release`. Apply or refresh the ruleset with:
 
 ```bash
 bash scripts/apply-branch-protection.sh
@@ -80,7 +80,7 @@ bash scripts/apply-branch-protection.sh
 
 ## Releasing
 
-Pushes to `main` run [semantic-release](https://github.com/semantic-release/semantic-release). `feat` and `fix` commits cut a GitHub Release and update [CHANGELOG.md](CHANGELOG.md). Install and update commands live in Getting started.
+Pushes to `main` run [semantic-release](https://github.com/semantic-release/semantic-release). `feat` and `fix` commits cut a GitHub Release and update [CHANGELOG.md](CHANGELOG.md). The release workflow pushes over SSH with the `RELEASE_DEPLOY_KEY` secret (the `semantic-release` deploy key); `GITHUB_TOKEN` alone cannot bypass the `build` ruleset on this user-owned repo. Install and update commands live in Getting started.
 
 ## Security
 
