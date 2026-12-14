@@ -80,7 +80,7 @@ bash scripts/apply-branch-protection.sh
 
 ## Releasing
 
-Pushes to `main` run [semantic-release](https://github.com/semantic-release/semantic-release). `feat` and `fix` commits cut a GitHub Release and update [CHANGELOG.md](CHANGELOG.md). The release workflow pushes over SSH with the `RELEASE_DEPLOY_KEY` secret (the `semantic-release` deploy key); `GITHUB_TOKEN` alone cannot bypass the `build` ruleset on this user-owned repo. Install and update commands live in Getting started.
+Pushes to `main` run [semantic-release](https://github.com/semantic-release/semantic-release). `feat` and `fix` commits cut a GitHub Release and update [CHANGELOG.md](CHANGELOG.md). The release workflow loads the `semantic-release` write deploy key (`RELEASE_DEPLOY_KEY`) and `.releaserc.json` sets `repositoryUrl` to SSH so `@semantic-release/git` does not honour the HTTPS `package.json` `repository.url` and push with `GITHUB_TOKEN` (which cannot bypass `require-ci-clean-build`). Install and update commands live in Getting started.
 
 ## Security
 
