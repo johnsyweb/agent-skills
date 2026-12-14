@@ -1,3 +1,14 @@
+## [1.1.2](https://github.com/johnsyweb/agent-skills/compare/v1.1.1...v1.1.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **ci:** add renovate-verify twin for non-Renovate PRs ([3f74d6c](https://github.com/johnsyweb/agent-skills/commit/3f74d6c800bc348c51965245fc678626456269e8))
+* **ci:** pin aube-lock so automerge waits for green ([3b48fae](https://github.com/johnsyweb/agent-skills/commit/3b48faea1da62571daddee0fdcb934b00f3df67d))
+* **ci:** push semantic-release commits via SSH deploy key ([1c938bd](https://github.com/johnsyweb/agent-skills/commit/1c938bd50a2cd867e8db96be5c52d489aeb0f59e))
+* **pr-description:** treat fetched third-party text as untrusted data ([b5b2268](https://github.com/johnsyweb/agent-skills/commit/b5b2268c8246b871d5e6a3ec0377aeeaf5316695))
+* **release:** force SSH repositoryUrl for changelog pushes ([79eb181](https://github.com/johnsyweb/agent-skills/commit/79eb181325186b89d67fc37c55d00f49d763bf1f))
+
 ## [1.1.1](https://github.com/johnsyweb/agent-skills/compare/v1.1.0...v1.1.1) (2026-08-15)
 
 
