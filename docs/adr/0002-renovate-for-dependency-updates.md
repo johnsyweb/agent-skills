@@ -9,7 +9,7 @@ Dependabot’s npm ecosystem does not refresh `aube-lock.yaml`. A custom Monday 
 ## Decision
 
 1. **Mend Renovate** via [johnsyweb/renovate-config](https://github.com/johnsyweb/renovate-config).
-2. **aube-lock** on `renovate/**` regenerates the lock, runs `./script/cibuild`, and publishes the `renovate-verify` Check Run on the final HEAD. After a lockfile commit it starts the CI workflows with `workflow_dispatch`, so the real required checks run on that commit. It never publishes copies of those checks: a copy can pass before the real CI has finished.
+2. **aube-lock** on `renovate/**` regenerates the lock, runs `./script/cibuild`, and publishes the `renovate-verify` Check Run on the final HEAD. After a lockfile commit it approves the pull request runs waiting on that commit, so the real required checks run there. A `workflow_dispatch` run isn't linked to the pull request, so it can't satisfy them. It never publishes copies of those checks: a copy can pass before the real CI has finished.
 3. **Membership** in [johnsyweb/github-infra](https://github.com/johnsyweb/github-infra).
 4. **Cutover** — remove Dependabot, Dependabot auto-merge, and the scheduled `aube-update` workflow in the same change.
 5. **Cooling** — Renovate seven days; aube `minimumReleaseAge: 10080`.
