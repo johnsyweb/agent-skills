@@ -1,0 +1,10 @@
+description: Installable agent skills for writing pull request descriptions, keeping a README up to date, and drafting Hubbard-form risk statements.
+homepage: "https://github.com/johnsyweb/agent-skills"
+topics:
+  - agent-skills
+  - claude
+  - conventional-commits
+  - cursor
+  - pull-requests
+  - readme
+  - semantic-release
